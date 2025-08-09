@@ -1,0 +1,4 @@
+workflow_name: Weekly Reminder Checklist
+input_file: ../data/deadlines.json
+template_file: ../templates/checklist-tmpl.yaml
+output_file: ../../docs/pm-checklist.md

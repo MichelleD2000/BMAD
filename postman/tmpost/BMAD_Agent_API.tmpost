@@ -1,0 +1,90 @@
+{
+  "info": {
+    "name": "BMAD Agent API Collection",
+    "_postman_id": "bmad-agent-demo",
+    "description": "Postman collection to test BMAD Agent API endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Start Agent",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:5000/agent/start",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "agent",
+            "start"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Send Query",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"query\": \"What's the current project deadline?\"}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/agent/query",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "agent",
+            "query"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Trigger Workflow",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"workflow\": \"generate_prd\"}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/agent/workflow",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "agent",
+            "workflow"
+          ]
+        }
+      }
+    }
+  ]
+}

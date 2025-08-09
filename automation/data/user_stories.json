@@ -1,0 +1,12 @@
+[
+  {
+    "role": "Student",
+    "goal": "track assignment deadlines",
+    "benefit": "never miss a due date"
+  },
+  {
+    "role": "Teacher",
+    "goal": "view student progress",
+    "benefit": "provide timely feedback"
+  }
+]

@@ -1,0 +1,286 @@
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 53, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 21, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 53, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 21, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 53, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 21, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 53, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 21, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 53, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 21, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 53, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 21, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 55, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 54, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 24, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 57, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 27, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 72, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 79, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 34, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 82, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 37, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 57, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 57, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 60, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 60, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 60, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 60, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 60, in <module>
+    render_workflow(workflow_file)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Suneth-PC\Downloads\Data Science Engineering - Intern\BMAD-DEMO_Pm\automation\planner_agent.py", line 30, in render_workflow
+    print(f"\U0001f504 Running workflow: {workflow_path}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>

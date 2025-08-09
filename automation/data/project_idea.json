@@ -1,0 +1,7 @@
+{
+  "title": "Student Task Manager",
+  "description": "A simple web app that allows students to manage and track their assignments, tasks, and deadlines.",
+  "features": ["Add task", "Set deadline", "Mark complete", "Send reminders"],
+  "stakeholders": ["Student", "Teacher", "Admin"],
+  "platform": "Web and Mobile"
+}

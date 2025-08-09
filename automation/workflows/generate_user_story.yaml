@@ -1,0 +1,4 @@
+workflow_name: Generate User Stories
+input_file: ../data/user_stories.json
+template_file: ../templates/story-tmpl.yaml
+output_file: ../../docs/story-1.md

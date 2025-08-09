@@ -1,0 +1,4 @@
+workflow_name: Generate PRD
+input_file: ../data/project_idea.json
+template_file: ../templates/prd-tmpl.yaml
+output_file: ../../docs/prd.md

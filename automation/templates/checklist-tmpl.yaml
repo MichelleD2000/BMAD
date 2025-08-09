@@ -1,0 +1,13 @@
+# 🧾 Weekly PM Checklist
+title: "Weekly Project Management Checklist"
+week_of: "{{ data.week_of }}"
+
+tasks:
+{% for task in data.tasks %}
+  - task: "{{ task.name }}"
+    due_date: "{{ task.due_date }}"
+    assigned_to: "{{ task.assigned_to }}"
+    status: "{{ task.status }}"
+{% endfor %}
+
+notes: "{{ data.notes }}"
